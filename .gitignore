@@ -1,0 +1,14 @@
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/
+htmlcov/
+.coverage
+output.*
+setup_git.py

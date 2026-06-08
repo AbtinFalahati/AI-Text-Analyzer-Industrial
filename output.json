@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total_tokens": 11,
+    "total_unique_tokens": 9,
+    "source_lines": 3,
+    "bytes_read": 138
+  },
+  "tokens": [
+    {
+      "token": "سلام",
+      "count": 3
+    },
+    {
+      "token": "clean",
+      "count": 1
+    },
+    {
+      "token": "fast",
+      "count": 1
+    },
+    {
+      "token": "project",
+      "count": 1
+    },
+    {
+      "token": "test",
+      "count": 1
+    },
+    {
+      "token": "تست",
+      "count": 1
+    },
+    {
+      "token": "مصنوعی",
+      "count": 1
+    },
+    {
+      "token": "هوش",
+      "count": 1
+    },
+    {
+      "token": "پروژه",
+      "count": 1
+    }
+  ]
+}

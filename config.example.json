@@ -1,0 +1,19 @@
+{
+  "min_token_len": 2,
+  "min_freq": 1,
+  "output_path": "output.tsv",
+  "output_format": "tsv",
+  "stopwords_path": null,
+  "include_header": false,
+  "top_n": null,
+  "encoding": "utf-8",
+  "fallback_encodings": ["utf-8-sig", "cp1256"],
+  "stream_files": true,
+  "max_input_bytes": null,
+  "batch_error_log_path": null,
+  "batch_workers": 1,
+  "enable_persian_stemming": false,
+  "enable_hazm_lemmatization": false,
+  "domain": null,
+  "batch_log_successes": false
+}
