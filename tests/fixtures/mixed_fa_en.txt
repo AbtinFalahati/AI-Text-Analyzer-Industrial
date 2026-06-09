@@ -1,0 +1,3 @@
+سلام سلام این یک تست است.
+This is a test. This project is fast and clean.
+سلام به پروژه هوش مصنوعی

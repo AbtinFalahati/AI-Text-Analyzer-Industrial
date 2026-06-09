@@ -1,0 +1,30 @@
+# Technology domain stopwords - Persian
+نرم‌افزار
+سخت‌افزار
+کامپیوتر
+سرور
+دیتابیس
+پایگاه داده
+شبکه
+اینترنت
+وب
+سایت
+اپلیکیشن
+برنامه
+سیستم
+پلتفرم
+ماژول
+کامپوننت
+API
+cloud
+server
+database
+network
+application
+software
+hardware
+platform
+module
+component
+interface
+protocol
